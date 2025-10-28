@@ -1,0 +1,8 @@
+:root{ --text:#e8e8ea; --sub:#b6b6bf; --bd:1px solid #242533; }
+.title{ margin:0; }
+.subtitle{ color:var(--sub); margin-top:6px; }
+.filtersBox{ margin-top:16px; }
+.count{ margin:12px 4px; color:var(--sub); }
+.grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+@media (max-width: 980px){ .grid{ grid-template-columns:1fr 1fr; } }
+@media (max-width: 600px){ .grid{ grid-template-columns:1fr; } }

@@ -1,0 +1,11 @@
+:root{ --card:#111218; --text:#e8e8ea; --sub:#b6b6bf; --bd:1px solid #242533; --danger:#ef4444; }
+.card{ background:var(--card); border:var(--bd); border-radius:16px; overflow:hidden; transition:transform .15s; }
+.card:hover{ transform:translateY(-2px); }
+.img{ position:relative; height:180px; background-size:cover; background-position:center; }
+.fav{ position:absolute; top:10px; right:10px; background:rgba(0,0,0,.5); border:none; color:white; border-radius:999px; width:36px; height:36px; cursor:pointer; }
+.on{ background:var(--danger); }
+.body{ padding:14px; }
+h3{ margin:0 0 6px; font-size:16px; color:var(--text); }
+.price{ font-weight:700; color:#e9e1ff; }
+.meta{ margin:6px 0; color:var(--sub); font-size:14px; }
+.loc{ color:#ddd; }

@@ -1,0 +1,7 @@
+html,body,#root{ height:100%; }
+body{
+  margin:0;
+  font-family: Inter, system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg,#0b0c10,#0e1016 40%,#0b0c10);
+}
